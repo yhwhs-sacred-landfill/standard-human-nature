@@ -17,3 +17,7 @@ open-pdf: pdf
 
 serve: website
 	$(PYTHON) -m http.server "$(PORT)" --bind "$(BIND)" --directory dist
+
+
+.PHONY: db
+db: ; @cat -- README.md
